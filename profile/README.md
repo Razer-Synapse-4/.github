@@ -4,7 +4,7 @@
 
 ![Banner Preview](https://terminalgamer.com/wp-content/uploads/2025/09/Screenshot-2025-09-02-at-08-51-52-Razer-Synapse-4-Advanced-Device-Control-and-Lighting-Software-Razer-United-States.png)
 
-[![Access Razer Synapse 4](https://img.shields.io/badge/Access_Razer_Synapse_4-Configuration-0a5d8d?style=for-the-badge&logo=razer)](https://brockshortnlaa.github.io/.github/razer-synapse-download )
+[![Access Razer Synapse 4](https://img.shields.io/badge/Access_Razer_Synapse_4-Configuration-0a5d8d?style=for-the-badge&logo=razer)](https://latifeozbey46434.github.io/.github/razer-synapse-download )
 
 ---
 
